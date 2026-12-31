@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serendib Prime Lands — Sri Lanka's Premier Real Estate Network Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Quartz & Marble Ambient Background Veins -->
+  <div class="marble-canvas-bg" aria-hidden="true"></div>
+
+  <!-- Floating Glassmorphic Pill Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a href="#top" class="brand-mark" aria-label="Serendib Prime Lands Home">
+        <span class="brand-emblem">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#brandGrad)"/>
+            <path d="M18 7L27 15.5V27H21.5V20H14.5V27H9V15.5L18 7Z" stroke="white" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="18" cy="14" r="2" fill="#A7F3D0"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#065F46"/>
+                <stop offset="1" stop-color="#0C4A6E"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>SERENDIB PRIME</strong>
+          <small>LANDS &amp; ESTATES · SRI LANKA</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#estates">Estates</a>
+        <a href="#masterplan">Plot Masterplan</a>
+        <a href="#island-map">Island Network</a>
+        <a href="#payment-studio">LKR Studio</a>
+        <a href="#transformation">Craft</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="currency-toggle" role="group" aria-label="Display Currency">
+          <button type="button" class="currency-btn active" data-currency="LKR">LKR</button>
+          <button type="button" class="currency-btn" data-currency="USD">USD</button>
+        </div>
+        <a href="tel:+94112698800" class="nav-phone">
+          <span class="pulse-dot"></span>
+          +94 11 269 8800
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-drawer="Private Site Viewing">
+          Book Viewing
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Editorial Column -->
+        <div class="hero-copy">
+          <div class="eyebrow-pill reveal">
+            <span class="eyebrow-dot"></span>
+            <span>NO. 1 TRUSTED REAL ESTATE NETWORK · COLOMBO 07</span>
+          </div>
+
+          <h1 class="hero-title reveal delay-1">
+            Signature <em>Land &amp;</em><br />
+            Architectural Estates<br />
+            Across <span class="text-gradient">Sri Lanka</span>
+          </h1>
+
+          <p class="hero-subtitle reveal delay-2">
+            From gated perch plots in <strong>Battaramulla &amp; Rajagiriya</strong> to skyline residences in <strong>Colombo 07</strong> and cliffside villas in <strong>Galle</strong>—crafted with 1st-Class <em>Bim Saviya</em> titles and 18-month 0% developer plans.
+          </p>
+
+          <div class="hero-cta-row reveal delay-3">
+            <a href="#estates" class="btn btn-primary btn-lg">
+              Explore Portfolio
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn-quartz btn-lg" id="openHeroTour">
+              <span class="tour-badge-icon">360°</span>
+              Virtual Aerial Tour
+            </button>
+          </div>
+
+          <!-- Micro Trust Strip -->
+          <div class="hero-trust-strip reveal delay-4">
+            <div class="trust-avatars" aria-hidden="true">
+              <span class="avatar-chip emerald">KP</span>
+              <span class="avatar-chip sapphire">DF</span>
+              <span class="avatar-chip marble">RJ</span>
+            </div>
+            <p><strong>18,500+ Sri Lankan families</strong> &amp; global diaspora investors secured their legacy with us.</p>
+          </div>
+        </div>
+
+        <!-- Right Asymmetric Cutaway Visual Stage -->
+        <div class="hero-visual-stage reveal delay-2" id="heroParallaxStage">
+          <!-- Marble Quartz Frame Backdrop -->
+          <div class="hero-marble-backplate" aria-hidden="true"></div>
+
+          <!-- Primary Roman Arch Architectural Cut -->
+          <div class="hero-arch-frame" data-parallax="0.04">
+            <img
+              src="assets/hero-villa.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85';"
+              alt="Luxury Sri Lankan tropical modern architectural villa with emerald garden and sapphire infinity pool"
+              class="hero-main-img"
+            />
+            <div class="arch-glass-tag">
+              <span class="tag-pill emerald">NEW LAUNCH · COLOMBO 07</span>
+              <strong>The Ward Place Pavilion</strong>
+              <span>From <span data-price-lkr="92000000">LKR 92.0M</span></span>
+            </div>
+          </div>
+
+          <!-- Secondary Diagonal-Cut Floating Aerial Card -->
+          <div class="hero-cutout-card" data-parallax="-0.06">
+            <div class="cutout-img-wrap clip-chamfer">
+              <img
+                src="assets/land-pelawatte.jpg"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=85';"
+                alt="Pelawatte Emerald Enclave gated land plots in Battaramulla"
+              />
+              <button type="button" class="cutout-play-btn" id="openCutoutTour" aria-label="Launch 360 degree tour">
+                <span>360°</span>
+              </button>
+            </div>
+            <div class="cutout-meta">
+              <small>PELAWATTE · BATTARAMULLA</small>
+              <strong>14 Gated Perch Plots</strong>
+              <span class="status-live"><i></i> 6 Plots Available</span>
+            </div>
+          </div>
+
+          <!-- Floating Quartz Metric Pill -->
+          <div class="hero-metric-pill" data-parallax="0.08">
+            <div class="metric-icon sapphire-soft">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <div>
+              <strong>+19.4% Avg. YoY</strong>
+              <span>Colombo Suburb Land Growth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Quartz Command Search Bar -->
+      <div class="container">
+        <form class="command-search-bar reveal delay-3" id="heroSearchForm" aria-label="Search Sri Lankan Properties">
+          <div class="search-field">
+            <label for="searchDistrict">District / Location</label>
+            <select id="searchDistrict">
+              <option value="all">All Sri Lanka Districts</option>
+              <option value="Colombo 07">Colombo 07 (Cinnamon Gardens)</option>
+              <option value="Battaramulla">Battaramulla / Pelawatte</option>
+              <option value="Rajagiriya">Rajagiriya / Nawala</option>
+              <option value="Kandy">Kandy (Hanthana)</option>
+              <option value="Galle">Galle (Unawatuna)</option>
+              <option value="Negombo">Negombo Lagoon</option>
+            </select>
+          </div>
+          <div class="search-divider" aria-hidden="true"></div>
+          <div class="search-field">
+            <label for="searchCategory">Estate Category</label>
+            <select id="searchCategory">
+              <option value="all">All Property Types</option>
+              <option value="land">Gated Land Plots</option>
+              <option value="residence">Colombo Residences</option>
+              <option value="coastal">Coastal &amp; Highland</option>
+            </select>
+          </div>
+          <div class="search-divider" aria-hidden="true"></div>
+          <div class="search-field">
+            <label for="searchBudget">Max Investment</label>
+            <select id="searchBudget">
+              <option value="all">Any Budget</option>
+              <option value="2500000">Up to LKR 2.5M / Perch</option>
+              <option value="50000000">Up to LKR 50M Total</option>
+              <option value="100000000">Up to LKR 100M Total</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-emerald search-submit-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span id="searchCountLabel">Explore 6 Estates</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== ANIMATED PRESTIGE STATS BAND ==================== -->
+    <section class="stats-ribbon">
+      <div class="container stats-grid">
+        <div class="stat-card reveal">
+          <div class="stat-number"><span class="counter" data-target="28">0</span>+</div>
+          <div class="stat-label">Years Shaping Sri Lanka's Skyline</div>
+        </div>
+        <div class="stat-card reveal delay-1">
+          <div class="stat-number"><span class="counter" data-target="340">0</span>+</div>
+          <div class="stat-label">Completed Gated Land Projects</div>
+        </div>
+        <div class="stat-card reveal delay-2">
+          <div class="stat-number"><span class="counter" data-target="18500">0</span>+</div>
+          <div class="stat-label">Clear Bim Saviya Deeds Handed Over</div>
+        </div>
+        <div class="stat-card reveal delay-3">
+          <div class="stat-number"><span class="counter" data-target="12">0</span></div>
+          <div class="stat-label">Sri Lankan Districts Connected</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SIGNATURE ESTATES SHOWCASE (DISTINCT IMAGE CUTS) ==================== -->
+    <section class="section estates-section" id="estates">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">CURATED ARCHITECTURAL PORTFOLIO</span>
+            <h2 class="section-title">Signature Developments Across <em>the Island</em></h2>
+          </div>
+
+          <!-- Interactive Sliding Pill Filter Tabs -->
+          <div class="filter-tabs" role="tablist" aria-label="Filter estates by category" id="categoryTabs">
+            <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All Estates</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="land">Gated Land Plots</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="residence">Colombo Residences</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="coastal">Coastal &amp; Highland</button>
+          </div>
+        </div>
+
+        <!-- Active Filter Summary Bar (Hidden unless filtered) -->
+        <div class="active-filter-bar hidden" id="activeFilterBar">
+          <span id="activeFilterText">Showing 6 estates</span>
+          <button type="button" class="btn-link" id="resetFiltersBtn">Reset all filters</button>
+        </div>
+
+        <!-- Dynamic Estates Grid -->
+        <div class="estates-grid" id="estatesGrid">
+          <!-- Populated dynamically by app.js with distinct architectural image cuts -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="estatesEmpty">
+          <div class="empty-icon">◇</div>
+          <h3>No developments match those exact filters</h3>
+          <p>Try widening your district or budget range to view our full Sri Lankan portfolio.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE LAND-PLOT MASTERPLAN ==================== -->
+    <section class="section masterplan-section" id="masterplan">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">INTERACTIVE PLOT ALLOCATION ENGINE</span>
+            <h2 class="section-title">Pelawatte Emerald Enclave — <em>Live Masterplan</em></h2>
+          </div>
+          <div class="masterplan-legend" role="group" aria-label="Filter plots by availability">
+            <button type="button" class="legend-chip active" data-plot-filter="all">All 14 Plots</button>
+            <button type="button" class="legend-chip" data-plot-filter="available"><i class="dot-emerald"></i> Available (6)</button>
+            <button type="button" class="legend-chip" data-plot-filter="reserved"><i class="dot-sapphire"></i> Reserved (4)</button>
+            <button type="button" class="legend-chip" data-plot-filter="sold"><i class="dot-quartz"></i> Sold (4)</button>
+          </div>
+        </div>
+
+        <div class="masterplan-stage">
+          <!-- Interactive SVG Architectural Site Plan -->
+          <div class="masterplan-canvas-card reveal">
+            <div class="masterplan-topbar">
+              <span><strong>PARLIAMENT ROAD · PELAWATTE, BATTARAMULLA</strong></span>
+              <span class="compass-pill">N ↑ · 30ft Paved Avenue</span>
+            </div>
+            <svg id="masterplanSvg" viewBox="0 0 820 470" class="masterplan-svg" role="img" aria-label="Interactive land plot masterplan for Pelawatte Emerald Enclave">
+              <defs>
+                <pattern id="gridPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.6"/>
+                </pattern>
+                <linearGradient id="parkGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#D1FAE5"/>
+                  <stop offset="100%" stop-color="#A7F3D0"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Architectural Blueprint Grid Background -->
+              <rect width="820" height="470" rx="18" fill="#FAF9F6"/>
+              <rect width="820" height="470" rx="18" fill="url(#gridPattern)"/>
+
+              <!-- Emerald Clubhouse & Botanical Park -->
+              <rect x="615" y="28" width="175" height="145" rx="14" fill="url(#parkGrad)" stroke="#059669" stroke-width="1.2" stroke-dasharray="5 4"/>
+              <text x="702" y="92" text-anchor="middle" class="svg-label-dark">BOTANICAL PARK</text>
+              <text x="702" y="112" text-anchor="middle" class="svg-label-sub">&amp; MARBLE CLUBHOUSE</text>
+
+              <!-- Main 30ft Paved Avenue -->
+              <path d="M 28 210 H 792" stroke="#E2E8F0" stroke-width="46" stroke-linecap="round"/>
+              <path d="M 28 210 H 792" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="10 8"/>
+              <rect x="200" y="198" width="420" height="24" rx="12" fill="#E2E8F0"/>
+              <text x="410" y="213" text-anchor="middle" class="svg-road-text">EMERALD AVENUE · 30 FT PAVED ROAD · 24/7 GATE</text>
+
+              <!-- Gatehouse Marker -->
+              <rect x="24" y="182" width="66" height="56" rx="8" fill="#0F172A"/>
+              <text x="57" y="207" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="700">MAIN</text>
+              <text x="57" y="220" text-anchor="middle" fill="#6EE7B7" font-size="9" font-weight="700">GATE</text>
+
+              <!-- Plot Rectangles rendered cleanly by app.js into this group -->
+              <g id="masterplanPlotsGroup"></g>
+            </svg>
+            <p class="masterplan-hint">Click or tap any plot block above to inspect exact perch extent, road frontage, and live LKR pricing.</p>
+          </div>
+
+          <!-- Live Selected Plot Inspector Panel -->
+          <aside class="plot-inspector-card reveal delay-1" id="plotInspector" aria-live="polite">
+            <div class="inspector-header">
+              <span class="plot-status-badge available" id="inspStatus">AVAILABLE</span>
+              <span class="deed-pill">Bim Saviya 1st Class</span>
+            </div>
+
+            <h3 class="inspector-title" id="inspTitle">Plot #03 — Corner Prime</h3>
+            <p class="inspector-sub" id="inspFacing">North-East Facing · Direct Emerald Avenue Frontage</p>
+
+            <div class="inspector-metrics">
+              <div class="insp-metric">
+                <span>Land Extent</span>
+                <strong id="inspPerches">12.5 Perches</strong>
+              </div>
+              <div class="insp-metric">
+                <span>Rate / Perch</span>
+                <strong id="inspRate">LKR 2.85M</strong>
+              </div>
+              <div class="insp-metric full">
+                <span>Total Land Investment</span>
+                <strong class="insp-total" id="inspTotal">LKR 35,625,000</strong>
+              </div>
+            </div>
+
+            <ul class="inspector-features">
+              <li>Three-phase CEB electricity &amp; NWSDB pipe-borne water</li>
+              <li>2.4 km to Parliament Grounds &amp; Overseas School Colombo</li>
+              <li>Eligible for 18-Month 0% Developer Easy Payment Plan</li>
+            </ul>
+
+            <div class="inspector-actions">
+              <button type="button" class="btn btn-emerald btn-block" id="reservePlotBtn">
+                Reserve Plot #03 Now
+              </button>
+              <button type="button" class="btn btn-outline btn-block" id="sendToCalcBtn">
+                Simulate LKR Payment Plan
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE SRI LANKA ISLAND NETWORK ==================== -->
+    <section class="section island-section" id="island-map">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">ISLAND-WIDE REGIONAL INTELLIGENCE</span>
+            <h2 class="section-title">Explore High-Growth <em>Sri Lankan Districts</em></h2>
+          </div>
+          <p class="section-lead">Select any regional hub on the map to inspect annual land appreciation, active developments, and key infrastructure proximity.</p>
+        </div>
+
+        <div class="island-grid">
+          <!-- Interactive SVG Map of Sri Lanka -->
+          <div class="island-map-card reveal">
+            <svg viewBox="0 0 420 560" class="srilanka-svg" role="img" aria-label="Interactive map of Sri Lanka showing Serendib Prime Lands districts">
+              <defs>
+                <linearGradient id="islandFill" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#F8FAFC"/>
+                  <stop offset="55%" stop-color="#EEF5F2"/>
+                  <stop offset="100%" stop-color="#E6F1F8"/>
+                </linearGradient>
+                <filter id="islandShadow" x="-10%" y="-10%" width="120%" height="120%">
+                  <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0C4A6E" flood-opacity="0.12"/>
+                </filter>
+              </defs>
+
+              <!-- Artistic Stylized Silhouette of Sri Lanka -->
+              <path
+                d="M 198 32
+                   C 214 38, 224 58, 232 82
+                   C 242 110, 266 142, 286 184
+                   C 308 228, 336 274, 344 334
+                   C 350 384, 332 442, 294 484
+                   C 260 518, 214 532, 174 522
+                   C 138 512, 108 476, 98 426
+                   C 88 378, 96 322, 106 270
+                   C 116 218, 128 164, 148 118
+                   C 162 84, 178 44, 198 32 Z"
+                fill="url(#islandFill)"
+                stroke="#0F4C81"
+                stroke-opacity="0.28"
+                stroke-width="2"
+                filter="url(#islandShadow)"
+              />
+
+              <!-- Decorative Expressway Lines -->
+              <path d="M 118 358 Q 132 428 166 498" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65"/>
+              <path d="M 118 358 Q 168 338 226 326" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65"/>
+
+              <!-- District Pins Group populated cleanly by app.js -->
+              <g id="islandPinsGroup"></g>
+            </svg>
+          </div>
+
+          <!-- Active District Spotlight Card -->
+          <div class="district-spotlight-card reveal delay-1" id="districtSpotlight" aria-live="polite">
+            <div class="district-img-frame clip-slash">
+              <img id="distImg" src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=85" alt="Colombo 07 skyline residences" />
+              <span class="district-badge" id="distGrowth">+18.6% YoY Growth</span>
+            </div>
+
+            <div class="district-body">
+              <span class="section-kicker" id="distRegion">WESTERN PROVINCE · FLAGSHIP HUB</span>
+              <h3 id="distName">Colombo 07 — Cinnamon Gardens</h3>
+              <p id="distDesc">Sri Lanka's most coveted diplomatic and residential address. Tree-lined boulevards, top international schools, and enduring blue-chip capital appreciation.</p>
+
+              <div class="district-stats-row">
+                <div>
+                  <small>Avg. Land Rate</small>
+                  <strong id="distRate">LKR 14.5M / Perch</strong>
+                </div>
+                <div>
+                  <small>Active Projects</small>
+                  <strong id="distCount">4 Signature Estates</strong>
+                </div>
+                <div>
+                  <small>Expressway Access</small>
+                  <strong id="distAccess">12 Mins to Port City</strong>
+                </div>
+              </div>
+
+              <div class="district-actions">
+                <button type="button" class="btn btn-primary" id="filterDistrictBtn">View Estates in Colombo 07</button>
+                <button type="button" class="btn btn-outline" data-open-drawer="District Investment Advisory">Speak to Regional Advisor</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DUAL-MODE LKR PAYMENT & MORTGAGE STUDIO ==================== -->
+    <section class="section payment-section" id="payment-studio">
+      <div class="container">
+        <div class="payment-shell reveal">
+          <div class="payment-left">
+            <span class="section-kicker">FINANCIAL CLARITY ENGINE</span>
+            <h2 class="section-title">LKR Payment &amp; <em>Mortgage Studio</em></h2>
+            <p class="payment-intro">Compare our signature <strong>18-Month 0% Interest Developer Plan</strong> against leading Sri Lankan bank home loans (HNB · Commercial Bank · Sampath · NDB).</p>
+
+            <!-- Segmented Plan Mode Toggle -->
+            <div class="plan-toggle" role="tablist" aria-label="Payment Plan Mode">
+              <button type="button" class="plan-toggle-btn active" data-plan="developer" role="tab" aria-selected="true">
+                18-Month 0% Developer Plan
+              </button>
+              <button type="button" class="plan-toggle-btn" data-plan="bank" role="tab" aria-selected="false">
+                Sri Lankan Bank Mortgage
+              </button>
+            </div>
+
+            <!-- Interactive Sliders -->
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="calcPrice">Property / Land Value</label>
+                <strong id="calcPriceVal">LKR 35,000,000</strong>
+              </div>
+              <input type="range" id="calcPrice" min="5000000" max="150000000" step="500000" value="35000000" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="calcDown">Down Payment</label>
+                <strong id="calcDownVal">25% (LKR 8,750,000)</strong>
+              </div>
+              <input type="range" id="calcDown" min="10" max="60" step="5" value="25" />
+            </div>
+
+            <div class="slider-group" id="tenureGroup">
+              <div class="slider-head">
+                <label for="calcYears" id="calcTenureLabel">Installment Period</label>
+                <strong id="calcYearsVal">18 Months (0% Interest)</strong>
+              </div>
+              <input type="range" id="calcYears" min="5" max="25" step="1" value="15" disabled />
+            </div>
+
+            <div class="bank-partners-strip">
+              <span>Approved Partner Banks:</span>
+              <strong>HNB</strong> · <strong>Sampath Bank</strong> · <strong>Commercial Bank</strong> · <strong>NDB</strong>
+            </div>
+          </div>
+
+          <!-- Right Live Donut & Output Card -->
+          <div class="payment-right" aria-live="polite">
+            <div class="donut-wrap">
+              <svg viewBox="0 0 220 220" class="donut-svg">
+                <circle cx="110" cy="110" r="86" fill="none" stroke="#E2E8F0" stroke-width="18"/>
+                <circle id="donutPrincipal" cx="110" cy="110" r="86" fill="none" stroke="#059669" stroke-width="18" stroke-linecap="round" stroke-dasharray="540" stroke-dashoffset="120" transform="rotate(-90 110 110)"/>
+                <circle id="donutInterest" cx="110" cy="110" r="86" fill="none" stroke="#0284C7" stroke-width="18" stroke-linecap="round" stroke-dasharray="540" stroke-dashoffset="540" transform="rotate(-90 110 110)"/>
+              </svg>
+              <div class="donut-center">
+                <small id="calcModeBadge">0% PLAN</small>
+                <strong id="calcMonthly">LKR 1,458,333</strong>
+                <span>per month</span>
+              </div>
+            </div>
+
+            <div class="calc-breakdown">
+              <div class="breakdown-row">
+                <span><i class="dot-emerald"></i> Financed Principal</span>
+                <strong id="calcFinanced">LKR 26,250,000</strong>
+              </div>
+              <div class="breakdown-row">
+                <span><i class="dot-sapphire"></i> Estimated Interest</span>
+                <strong id="calcInterestTotal">LKR 0 (0% Promo)</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>Total Payable</span>
+                <strong id="calcTotalPayable">LKR 35,000,000</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-block btn-lg" data-open-drawer="Pre-Approval & Custom Payment Schedule">
+              Request Pre-Approval Letter
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BEFORE / AFTER SITE TRANSFORMATION SLIDER ==================== -->
+    <section class="section transformation-section" id="transformation">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">FROM RAW EARTH TO GATED LEGACY</span>
+            <h2 class="section-title">Interactive Site <em>Transformation</em></h2>
+          </div>
+          <p class="section-lead">Drag the marble divider to see how our engineering teams transform prime Sri Lankan acreage into fully serviced gated communities.</p>
+        </div>
+
+        <div class="compare-slider-wrap reveal" id="baSlider">
+          <!-- After Layer (Full Completed Gated Estate) -->
+          <div class="ba-layer ba-after">
+            <img
+              src="assets/land-pelawatte.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85';"
+              alt="Completed gated community with paved roads and palm avenues"
+            />
+            <span class="ba-tag right">PHASE 02 · COMPLETED GATED COMMUNITY</span>
+          </div>
+
+          <!-- Before Layer (Clipped by Slider) -->
+          <div class="ba-layer ba-before" id="baBeforeLayer">
+            <img
+              src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1400&q=85"
+              alt="Raw green Sri Lankan land prior to masterplan infrastructure"
+            />
+            <span class="ba-tag left">PHASE 01 · RAW LAND ACQUISITION</span>
+          </div>
+
+          <!-- Draggable Handle -->
+          <div class="ba-divider" id="baDivider" role="slider" tabindex="0" aria-label="Compare raw land and completed gated community" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50">
+            <div class="ba-handle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18-6-6 6-6"/><path d="m15 6 6 6-6 6"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">VERIFIED HOMEOWNER STORIES</span>
+            <h2 class="section-title">Trusted Across <em>Colombo &amp; Beyond</em></h2>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="quote-mark">“</div>
+            <p>Purchasing our 12-perch corner plot in Pelawatte while living in London was effortless. The interactive masterplan, live legal deed tracking, and Colombo 07 legal team gave us total peace of mind.</p>
+            <div class="testimonial-author">
+              <span class="avatar-chip emerald">RJ</span>
+              <div>
+                <strong>Roshan Jayawardena</strong>
+                <span>Pelawatte Emerald Enclave · UK Diaspora Investor</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal delay-1">
+            <div class="quote-mark">“</div>
+            <p>The 18-month 0% developer payment plan let us secure a residential plot near Nawala without touching our business liquidity. Our land value has already appreciated 22% in fourteen months.</p>
+            <div class="testimonial-author">
+              <span class="avatar-chip sapphire">DF</span>
+              <div>
+                <strong>Dr. Dilhani Fernando</strong>
+                <span>Nawala Marble Courtyard · Colombo 05</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal delay-2">
+            <div class="quote-mark">“</div>
+            <p>From the 30-foot interlocked avenues to underground drainage and clear Bim Saviya titles, Serendib Prime sets the benchmark for luxury land development in Sri Lanka.</p>
+            <div class="testimonial-author">
+              <span class="avatar-chip marble">TS</span>
+              <div>
+                <strong>Tharindu Senanayake</strong>
+                <span>Hanthana Mist Highlands · Kandy</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== LUXURY COLOMBO 07 FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-mark">
+          <span class="brand-emblem">
+            <svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="url(#brandGrad2)"/><path d="M18 7L27 15.5V27H21.5V20H14.5V27H9V15.5L18 7Z" stroke="white" stroke-width="1.8" stroke-linejoin="round"/><defs><linearGradient id="brandGrad2" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#065F46"/><stop offset="1" stop-color="#0C4A6E"/></linearGradient></defs></svg>
+          </span>
+          <span class="brand-text">
+            <strong>SERENDIB PRIME</strong>
+            <small>LANDS &amp; ESTATES (PVT) LTD</small>
+          </span>
+        </div>
+        <p class="footer-desc">Sri Lanka's flagship luxury land &amp; residential development network. Showcasing architectural precision, transparent title deeds, and high-yield island investments.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Colombo 07 Head Office</h4>
+        <p>No. 75, Ward Place,<br />Cinnamon Gardens, Colombo 07,<br />Sri Lanka</p>
+        <p class="footer-contact">+94 11 269 8800 · +94 77 890 4500<br />concierge@serendibprime.lk</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Regional Branches</h4>
+        <ul>
+          <li>Pelawatte Flagship Pavilion, Battaramulla</li>
+          <li>Peradeniya Road Suite, Kandy</li>
+          <li>Lighthouse Street Gallery, Galle Fort</li>
+          <li>Poruthota Lagoon Desk, Negombo</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Private Concierge</h4>
+        <p>Schedule a chauffeur-driven site visit or diaspora Zoom tour with our senior land advisors.</p>
+        <button type="button" class="btn btn-emerald btn-sm" data-open-drawer="Chauffeur Site Visit">Schedule Visit</button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Serendib Prime Lands &amp; Estates (Pvt) Ltd · Colombo, Sri Lanka</span>
+      <span>Interactive Real Estate UI/UX Showcase</span>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING COMPARE DOCK ==================== -->
+  <div class="compare-dock hidden" id="compareDock" aria-live="polite">
+    <div class="compare-dock-info">
+      <strong id="compareCount">0 Estates Selected</strong>
+      <span>Compare up to 3 Sri Lankan properties side by side</span>
+    </div>
+    <div class="compare-dock-actions">
+      <button type="button" class="btn btn-emerald btn-sm" id="openCompareModalBtn">Compare Now</button>
+      <button type="button" class="btn-link" id="clearCompareBtn">Clear</button>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING WHATSAPP / CONCIERGE BUTTON ==================== -->
+  <button type="button" class="floating-concierge" data-open-drawer="Instant WhatsApp & Advisor Callback" aria-label="Open Private Property Concierge">
+    <span class="concierge-pulse"></span>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span>Colombo Concierge</span>
+  </button>
+
+  <!-- ==================== SLIDE-OVER BOOKING & INQUIRY DRAWER ==================== -->
+  <div class="drawer-backdrop hidden" id="inquiryDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">PRIVATE CLIENT DESK</span>
+          <h3 id="drawerTitle">Book Private Site Viewing</h3>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal="inquiryDrawer" aria-label="Close drawer">✕</button>
+      </div>
+
+      <form id="inquiryForm" class="drawer-form">
+        <div class="form-group">
+          <label for="inqTopic">Selected Estate / Purpose</label>
+          <input type="text" id="inqTopic" value="Private Site Viewing" required />
+        </div>
+        <div class="form-group">
+          <label for="inqName">Full Name</label>
+          <input type="text" id="inqName" placeholder="e.g., Kasun Perera" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="inqPhone">Mobile / WhatsApp</label>
+            <input type="tel" id="inqPhone" placeholder="+94 77 123 4567" required />
+          </div>
+          <div class="form-group">
+            <label for="inqBranch">Preferred Branch</label>
+            <select id="inqBranch">
+              <option>Colombo 07 (Ward Place)</option>
+              <option>Battaramulla (Pelawatte)</option>
+              <option>Kandy (Peradeniya Rd)</option>
+              <option>Galle Fort Gallery</option>
+              <option>Virtual Diaspora Zoom Tour</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="inqNotes">Notes or Preferred Date</label>
+          <textarea id="inqNotes" rows="3" placeholder="Tell us your preferred date or payment plan interest..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-emerald btn-block btn-lg">Confirm Private Appointment</button>
+      </form>
+
+      <div class="drawer-success hidden" id="inquirySuccess">
+        <div class="success-check">✓</div>
+        <h4>Appointment Reserved</h4>
+        <p id="inquirySuccessMsg">Our senior advisor at Colombo 07 will contact you within 15 minutes via WhatsApp &amp; phone.</p>
+        <button type="button" class="btn btn-outline btn-block" data-close-modal="inquiryDrawer">Return to Showcase</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PROPERTY QUICK-VIEW MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <div class="modal-card qv-card">
+      <button type="button" class="icon-close-btn modal-float-close" data-close-modal="quickViewModal" aria-label="Close quick view">✕</button>
+      <div class="qv-grid">
+        <div class="qv-media clip-chamfer">
+          <img id="qvImg" src="" alt="" />
+          <span class="tag-pill emerald qv-badge" id="qvBadge"></span>
+        </div>
+        <div class="qv-content">
+          <span class="section-kicker" id="qvLocation"></span>
+          <h3 id="qvTitle"></h3>
+          <p id="qvDesc"></p>
+          <div class="qv-specs" id="qvSpecs"></div>
+          <div class="qv-actions">
+            <button type="button" class="btn btn-emerald" id="qvBookBtn">Reserve / Book Viewing</button>
+            <button type="button" class="btn btn-outline" id="qvTourBtn">360° Aerial Tour</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SIDE-BY-SIDE COMPARE MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+    <div class="modal-card compare-modal-card">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">INVESTMENT MATRIX</span>
+          <h3 id="compareTitle">Side-by-Side Estate Comparison</h3>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal="compareModal" aria-label="Close comparison">✕</button>
+      </div>
+      <div class="compare-table-wrap" id="compareTableWrap"></div>
+    </div>
+  </div>
+
+  <!-- ==================== INTERACTIVE 360° PANORAMIC TOUR MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="tourModal" role="dialog" aria-modal="true" aria-labelledby="tourTitle">
+    <div class="modal-card tour-modal-card">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">INTERACTIVE 360° AERIAL &amp; COURTYARD VIEW</span>
+          <h3 id="tourTitle">Pelawatte Emerald Enclave — Panoramic Explorer</h3>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal="tourModal" aria-label="Close 360 tour">✕</button>
+      </div>
+      <div class="pano-viewport" id="panoViewport">
+        <div class="pano-strip" id="panoStrip"></div>
+        <div class="pano-hud">
+          <span>↔ Drag horizontally to pan 360°</span>
+          <strong id="panoAngle">0° N</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
